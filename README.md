@@ -6,6 +6,10 @@
 
 🎯 Currently focusing on **Java, DSA, Backend Development and Full-Stack Development**.
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Java+Developer;DSA+Enthusiast;Backend+Developer;Node.js+Developer;React.js+Developer;Full+Stack+Developer" />
+</p>
+
 ---
 
 ## 👩‍💻 About Me
