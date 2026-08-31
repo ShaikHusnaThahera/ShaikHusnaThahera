@@ -105,9 +105,10 @@ My repository containing solutions to programming and DSA problems that I solve 
 🔹 Node.js
 🔹 Full-Stack Development
 
-## Contact 
 
 ```markdown
+## Contact 
+
 💼 **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/shaik-husna-thahera/)
 
 📧 **Email:** shaikhusnathahera@gmail.com
